@@ -1,0 +1,50 @@
+/*
+class
+    - class is a blueprint for creating objects with specific properties and methods.
+    - Classes help in organizing code, promoting reusability, and implementing object-oriented programming concepts like encapsulation, inheritance, and polymorphism.
+    - Syntax:
+        class ClassName {
+            // properties
+            property1: type;
+            property2: type;    
+            // constructor   
+            constructor(parameter1: type, parameter2: type) {
+                this.property1 = parameter1;
+                this.property2 = parameter2;
+            }
+            // methods
+            method1(): returnType {
+                // method body
+            }
+            method2(): returnType {
+                // method body
+            }   
+        }
+    - Here is an example:
+*/
+
+/*ReadOnly Property
+    - readonly properties can only be assigned during declaration or within the constructor of the class. Once assigned, their values cannot be changed.
+*/
+
+/*optional properties
+    - optional properties are properties that may or may not be present on an object. They are denoted by a question mark (?) after the property name in the class definition.
+    - Syntax:
+        class ClassName {
+            property1: type // required property
+            property2?: type // optional property
+        }
+    - Here is an example:
+*/  
+
+/*static properties and methods
+    - static properties and methods belong to the class itself rather than to any specific instance of the class. They can be accessed without creating an instance of the class.
+    - Syntax:
+        class ClassName {       
+            static staticProperty: type;
+            static staticMethod(): returnType {
+                // method body
+            }
+        }
+    - Here is an example:
+*/  
